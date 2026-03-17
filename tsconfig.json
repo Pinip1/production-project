@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist/",
+        "noImplicitAny": true,
+        // параметр компилятора TypeScript, который указывает генерацию кода модуля с использованием ES-модулей
+        "module": "esnext",
+        "target": "es5",
+        "jsx": "react-jsx",
+        "allowJs": true,
+        "moduleResolution": "node",
+        // Позволяет работать с пакетами через import/export, если они даже работают на CommonJs
+        "esModuleInterop": true,
+        // Если библиотека не имеет дефолтный импорт, то данное св-во позволяет использовать обычный импорт без * as Name
+        "allowSyntheticDefaultImports": true,
+    },
+    // Устранение ошибки работы вебпака при его реализации на ts формате
+    "ts-node": {
+        "compilerOptions": {
+            "module": "CommonJS"
+        }
+    },
+}
